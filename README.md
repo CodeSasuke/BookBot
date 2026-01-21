@@ -1,15 +1,21 @@
-# bookbot
+# 📚 BookBot
 
-BookBot is my first [Boot.dev](https://www.boot.dev) project!
+A simple text analyzer that counts words and character frequencies in any book. Built as my first [Boot.dev](https://www.boot.dev) project!
 
-This project takes a book as an argument and then returns a basic report of that book, like total number of words, and the number of each type of characters.
+## Usage
 
-Sample Input 
+```bash
+python3 main.py <path_to_book>
+```
 
+**Example:**
+```bash
 python3 main.py books/frankenstein.txt
+```
 
-Sample output 
+## Output
 
+```
 ============ BOOKBOT ============
 Analyzing book found at books/frankenstein.txt...
 ----------- Word Count ----------
@@ -18,31 +24,19 @@ Found 75767 total words
 e: 44538
 t: 29493
 a: 25894
-o: 24494
-i: 23927
-n: 23643
-s: 20360
-r: 20079
-h: 19176
-d: 16318
-l: 12306
-m: 10206
-u: 10111
-c: 9011
-f: 8451
-y: 7756
-w: 7450
-p: 5952
-g: 5795
-b: 4868
-v: 3737
-k: 1661
-x: 691
-j: 497
-q: 325
-z: 235
-æ: 28
-â: 8
-ê: 7
-ë: 2
-ô: 1
+...
+```
+
+Characters are sorted by frequency and displayed in descending order.
+
+## What I Learned
+
+Through building BookBot, I gained hands-on experience with:
+
+- **File I/O**: Reading and processing text files in Python
+- **String manipulation**: Converting text to lowercase and iterating through characters
+- **Dictionaries**: Using dictionaries to count character frequencies
+- **Sorting**: Converting dictionaries to lists and implementing custom sort functions
+- **Command-line arguments**: Using `sys.argv` to accept file paths as input
+- **Code organization**: Separating logic into modules (`main.py` and `stats.py`)
+- **Functions**: Writing reusable functions for specific tasks
